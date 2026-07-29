@@ -1,0 +1,56 @@
+name: project_boilerplates
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_dotenv: ^5.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_flavorizr: ^2.2.3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env.staging
+    - .env.production
+
+flavorizr:
+  app:
+    android:
+      otp: "yours"
+    ios:
+      otp: "yours"
+
+  flavors:
+    staging:
+      app:
+        name: "Boilerplate Staging"
+      android:
+        applicationId: "com.handy.project_boilerplates.staging"
+        icon: "assets/app_icon.png"
+      ios:
+        bundleId: "com.handy.project_boilerplates.staging"
+        icon: "assets/app_icon.png"
+
+    production:
+      app:
+        name: "Boilerplate"
+      android:
+        applicationId: "com.handy.project_boilerplates"
+        icon: "assets/app_icon.png"
+      ios:
+        bundleId: "com.handy.project_boilerplates"
+        icon: "assets/app_icon.png"
