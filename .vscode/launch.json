@@ -6,48 +6,30 @@
       "request": "launch",
       "type": "dart",
       "program": "lib/main.dart",
-      "args": [
-        "--flavor",
-        "staging"
-      ]
+      "args": ["--flavor", "staging"]
     },
     {
       "name": "Debug Production",
       "request": "launch",
       "type": "dart",
       "program": "lib/main.dart",
-      "args": [
-        "--flavor",
-        "production"
-      ]
+      "args": ["--flavor", "production"]
     },
     {
-      "name": "Release Staging (Obfuscated)",
+      "name": "Release Staging Config",
       "request": "launch",
       "type": "dart",
       "program": "lib/main.dart",
       "flutterMode": "release",
-      "args": [
-        "--flavor",
-        "staging",
-        "--obfuscate",
-        "--split-debug-info",
-        "build/app/outputs/symbols/staging"
-      ]
+      "args": ["--flavor", "staging"]
     },
     {
-      "name": "Release Production (Obfuscated)",
+      "name": "Release Production Config",
       "request": "launch",
       "type": "dart",
       "program": "lib/main.dart",
       "flutterMode": "release",
-      "args": [
-        "--flavor",
-        "production",
-        "--obfuscate",
-        "--split-debug-info",
-        "build/app/outputs/symbols/production"
-      ]
+      "args": ["--flavor", "production"]
     }
   ]
 }

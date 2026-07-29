@@ -10,3 +10,7 @@
 -keepclassmembers class * {
     @android.webkit.JavascriptInterface <methods>;
 }
+
+# Ignore missing Google Play Core classes referenced by Flutter deferred components
+-dontwarn com.google.android.play.core.**
+
